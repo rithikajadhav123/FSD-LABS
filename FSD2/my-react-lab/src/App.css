@@ -1,0 +1,87 @@
+/* Page styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* Main container */
+.app-container {
+  text-align: center;
+  padding: 40px;
+  min-height: 100vh;
+}
+
+/* Title */
+.title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+/* Subtitle */
+.subtitle {
+  color: gray;
+  margin-bottom: 20px;
+}
+
+/* Button container */
+.nav-buttons {
+  margin: 20px 0;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Individual button colors */
+.home-btn {
+  background-color: #0d6efd;
+}
+
+.about-btn {
+  background-color: #198754;
+}
+
+.contact-btn {
+  background-color: #6f42c1;
+}
+
+/* Task box */
+.task-box {
+  background-color: #dbeafe;
+  padding: 15px;
+  margin: 20px auto;
+  width: 60%;
+  border-left: 5px solid #0d6efd;
+  text-align: left;
+}
+
+/* Content section */
+.content {
+  margin-top: 20px;
+}
+
+/* Concept recap */
+.concept {
+  margin-top: 40px;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.concept h4 {
+  margin-bottom: 10px;
+}
+
+.concept ul {
+  padding-left: 20px;
+}
